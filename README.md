@@ -11,7 +11,7 @@
   <a href="https://github.com/theworker02/later/actions/workflows/ci.yml"><img src="https://github.com/theworker02/later/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI status"></a>
   <a href="https://github.com/theworker02/later/actions/workflows/pages.yml"><img src="https://github.com/theworker02/later/actions/workflows/pages.yml/badge.svg?branch=main" alt="Documentation status"></a>
   <a href="https://rubygems.org/gems/later">RubyGems package</a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-0B1F33):
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0B1F33):
 
 ```sh
 gem install later
@@ -302,7 +302,7 @@ Good contributions usually include focused tests, documentation for public behav
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
