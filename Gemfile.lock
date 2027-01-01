@@ -7,8 +7,8 @@ GEM
       prism (~> 1.5)
     prism (1.9.0)
     rake (13.2.1)
-    sqlite3 (2.9.6-x64-mingw-ucrt)
-    sqlite3 (2.9.6-x86_64-linux-gnu)
+    sqlite3 (2.11.0-x64-mingw-ucrt)
+    sqlite3 (2.11.0-x86_64-linux-gnu)
 
 PLATFORMS
   x64-mingw-ucrt
@@ -17,15 +17,15 @@ PLATFORMS
 DEPENDENCIES
   minitest (= 6.0.6)
   rake (= 13.2.1)
-  sqlite3 (= 2.9.6)
+  sqlite3 (= 2.11.0)
 
 CHECKSUMS
   drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
   minitest (6.0.6) sha256=153ea36d1d987a62942382b61075745042a2b3123b1cd48f4c3675af9cc7d6f1
   prism (1.9.0) sha256=7b530c6a9f92c24300014919c9dcbc055bf4cdf51ec30aed099b06cd6674ef85
   rake (13.2.1) sha256=46cb38dae65d7d74b6020a4ac9d48afed8eb8149c040eccf0523bec91907059d
-  sqlite3 (2.9.6-x64-mingw-ucrt) sha256=1f2b88f417fd0a8c1d5ef19c7e817d8b9c61bee6e33b6b36255fb6e40148e6f8
-  sqlite3 (2.9.6-x86_64-linux-gnu) sha256=613188ce02f614126ddbc38c5e217ccffd6306d0dcd9adca9764547aa890a634
+  sqlite3 (2.11.0-x64-mingw-ucrt) sha256=c150d94f0efa26c70cbc8dabc97fda24b73a25271c487dd4acce2bdc2ea788db
+  sqlite3 (2.11.0-x86_64-linux-gnu) sha256=4f38857684e582f7c9c1558666b9edcf953c6ada7539c9d349bcc9605fd4755b
 
 BUNDLED WITH
    2.6.9
